@@ -1,0 +1,11 @@
+Django==5.2.20
+djangorestframework==3.18.3
+django-cors-headers==4.9.0
+PyMySQL==1.2.4
+python-dotenv==1.2.4
+requests==2.34.2
+cryptography>=44,<48
+dj-database-url>=2.3,<3
+psycopg[binary]>=3.2,<4
+gunicorn>=23,<24
+whitenoise>=6.8,<7
